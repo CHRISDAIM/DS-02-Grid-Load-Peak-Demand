@@ -1,0 +1,2 @@
+series,observations,mean_actual,model_mae,baseline_mae,most_frequent_peak_hour
+Germany,2208,56596,2225.6,2897.1,10

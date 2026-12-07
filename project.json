@@ -1,0 +1,15 @@
+{
+  "mode": "grid",
+  "title": "Electricity Grid Load & Peak-Demand Predictor",
+  "decision": "Dispatch analysts can use next-day hourly Germany load predictions to flag high-demand hours.",
+  "source": "https://data.open-power-system-data.org/time_series/2020-10-06/",
+  "files": [
+    "grid.csv",
+    "weather.json"
+  ],
+  "limits": [
+    "2018\u20132019 German total load, MW, UTC. Last quarter of 2019 is held out; this is not a live grid appliance.",
+    "Load inputs are at least 24 hours old. The optional Berlin temperature is an archive reanalysis lagged by 24 hours, not a real-time sensor or a nationwide weather average.",
+    "Train-set 90th percentile defines peak; model and weekly naive forecasts use the same threshold. No locational tariffs, constraints, or dispatch commands are modelled."
+  ]
+}
